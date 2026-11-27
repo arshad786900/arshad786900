@@ -1,0 +1,7 @@
+{
+  "name": "arshad-mods",
+  "owner": { "name": "arshad786900" },
+  "plugins": [
+    { "name": "message-sorter", "source": "./message-sorter", "description": "Holds long messages: sorts them into Goal, Facts and Asks, asks up to 3 questions only on real ambiguity, then restates the clear version." }
+  ]
+}

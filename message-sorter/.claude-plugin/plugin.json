@@ -1,0 +1,1 @@
+{ "name": "message-sorter", "version": "0.1.0", "description": "Holds long messages: sorts them into Goal, Facts and Asks, asks up to 3 questions only on real ambiguity, then restates the clear version before acting." }
